@@ -1,7 +1,7 @@
 [
   "bitwarden"
   "brave-browser"
-  "cursor"
+  "grok-build-app"
   "cursor-cli"
   "discord"
   "freedom"
