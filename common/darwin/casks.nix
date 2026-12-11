@@ -21,7 +21,6 @@
   "skim"
   "slack"
   "spotify"
-  "visual-studio-code"
   "vlc"
   "whatsapp"
   "wireshark-app"
