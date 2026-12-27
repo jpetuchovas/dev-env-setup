@@ -23,11 +23,12 @@
     brews = import ./brews.nix;
     casks = import ./casks.nix;
     # Extract info from the App Store using the following instructions:
-    # https://github.com/mas-cli/mas?tab=readme-ov-file#-app-ids
+    # https://github.com/mas-cli/mas?tab=readme-ov-file#app-ids
     masApps = {
       Pages = 361309726;
       Keynote = 361285480;
       Numbers = 361304891;
+      Tailscale = 1475387142;
     };
     onActivation = {
       autoUpdate = true;
