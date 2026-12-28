@@ -35,6 +35,9 @@
       cleanup = "zap";
       upgrade = true;
     };
+    taps = [
+      "babarot/tap"
+    ];
   };
 
   home-manager.useGlobalPkgs = true;

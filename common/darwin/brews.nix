@@ -1,4 +1,5 @@
 [
+  "babarot/tap/rex-workspaces"
   "cspell"
   "fnm"
   "lua"
