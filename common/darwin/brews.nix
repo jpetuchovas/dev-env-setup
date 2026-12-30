@@ -1,5 +1,6 @@
 [
   "babarot/tap/rex-workspaces"
+  "babarot/tap/rexiew"
   "cspell"
   "fnm"
   "lua"

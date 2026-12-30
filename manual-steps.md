@@ -20,6 +20,15 @@ Install the latest Node.js version:
 fnm install --lts
 ```
 
+## Rex
+
+Generate the rexiew Lua module, which `~/.config/rex/init.lua` loads, and reload the Rex config:
+
+```bash
+rexiew install
+rex config reload
+```
+
 ## Scala
 
 If needed, install Scala 2.12.20 using [coursier](https://get-coursier.io/):
